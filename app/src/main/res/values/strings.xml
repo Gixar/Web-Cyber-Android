@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Web Cypher</string>
+    <string name="encrypt">ENCRYPT</string>
+    <string name="decrypt">DECRYPT</string>
+    <string name="enter_text">Enter text to process...</string>
+    <string name="enter_url">Enter encryption/decryption URL...</string>
+    <string name="process">PROCESS</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+    <string name="result">Result</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="processing">Processing...</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="invalid_url">Invalid URL</string>
+    <string name="network_error">Network error</string>
+    <string name="back">BACK</string>
+    <string name="clear">CLEAR</string>
+</resources>
